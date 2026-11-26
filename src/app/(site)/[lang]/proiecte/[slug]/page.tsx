@@ -38,7 +38,7 @@ export default async function ProjectPage(props: Props) {
           <NextLink className="back rv" href={`/${lang}#lucrari`}><Arrow s={14} /> {ui.back[lang]}</NextLink>
           <div className="pp-top">
             <div>
-              <span className="label rv"><b>{pad(i + 1)}</b> / {pad(n)} · {p.category}</span>
+              <span className="label rv">{p.category}</span>
               <h1 className="rv">{p.title}</h1>
               <p className="lead rv">{p.summary}</p>
               {(p.link || p.repo) && (
@@ -49,7 +49,7 @@ export default async function ProjectPage(props: Props) {
               )}
             </div>
             <aside className="card spec rv">
-              <div className="spec-hd"><span className="label">{ui.overview[lang]}</span><span className="label">/{p.slug}</span></div>
+              <div className="spec-hd"><span className="label">{ui.overview[lang]}</span></div>
               <dl>
                 <dt>{ui.role[lang]}</dt><dd>{p.role}</dd>
                 <dt>{ui.period[lang]}</dt><dd>{p.period}</dd>
@@ -69,7 +69,7 @@ export default async function ProjectPage(props: Props) {
           </div>
 
           <div className="pp-body">
-            <span className="label rv"><b>§</b> {lang === "ro" ? "Despre proiect" : "About the project"}</span>
+            <span className="label rv">{lang === "ro" ? "Despre proiect" : "About the project"}</span>
             <div className="rv">
               <div className="pp-desc">{p.description.map((t) => <p key={t}>{t}</p>)}</div>
               {p.highlights.length > 0 && <ul className="pp-hl">{p.highlights.map((h) => <li key={h}>{h}</li>)}</ul>}

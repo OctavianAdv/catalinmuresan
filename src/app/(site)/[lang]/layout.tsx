@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Effects from "@/components/Effects";
+import Notify from "@/components/Notify";
 import { isLang, LANGS, profile } from "@/lib/i18n";
 import "../../globals.css";
 
@@ -38,6 +39,7 @@ export default async function SiteLayout({ children, params }: { children: React
         <div className="rails" aria-hidden="true" />
         <Header lang={lang} />
         <div className="site">{children}</div>
+        <Notify lang={lang} />
         <Effects />
       </body>
     </html>

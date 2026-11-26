@@ -27,8 +27,8 @@ export default function Header({ lang }: { lang: Lang }) {
           <span className="brand-nm"><span>{profile.name}</span><span>software · devops</span></span>
         </NextLink>
         <nav className="nav" aria-label="Secțiuni">
-          {copy.nav.map(([id, label], i) => (
-            <NextLink key={id} href={`${home}#${id}`}><i>0{i + 1}</i>{label[lang]}</NextLink>
+          {copy.nav.map(([id, label]) => (
+            <NextLink key={id} href={`${home}#${id}`}>{label[lang]}</NextLink>
           ))}
         </nav>
         <div className="hdr-r">

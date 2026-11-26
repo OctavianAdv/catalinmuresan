@@ -18,15 +18,12 @@ const Html = ({ as: Tag = "p", html, className }: { as?: "p" | "span" | "h2"; ht
 );
 const d = (s: number) => ({ "--d": `${s}s` }) as React.CSSProperties;
 
-function SecHead({ n, title, text }: { n: string; title: string; text?: string }) {
+function SecHead({ title, text }: { title: string; text?: string }) {
   return (
     <div className="sec-hd rv">
-      <span className="label"><b>§{n}</b></span>
       <h2>{title}</h2>
       {text ? <p>{text}</p> : <span />}
       <div className="hr" />
-      <i className="cross" style={{ left: -5, bottom: -5 }} />
-      <i className="cross" style={{ right: -5, bottom: -5 }} />
     </div>
   );
 }
@@ -60,7 +57,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
             </div>
 
             <aside className="card spec rv" style={d(0.15)}>
-              <div className="spec-hd"><span className="label">{copy.spec.title[lang]}</span><span className="label">cv.{lang}</span></div>
+              <div className="spec-hd"><span className="label">{copy.spec.title[lang]}</span></div>
               <dl>
                 <dt>{copy.spec.status[lang]}</dt><dd><span className="label" style={{ color: "var(--text)" }}><span className="led" />{copy.spec.statusV[lang]}</span></dd>
                 <dt>{copy.spec.base[lang]}</dt><dd>{profile.location}</dd>
@@ -86,12 +83,12 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       {/* ===== §01 LUCRĂRI ===== */}
       <section className="sec" id="lucrari">
         <div className="wrap">
-          <SecHead n="01" title={copy.work[lang]} text={copy.workP[lang]} />
+          <SecHead title={copy.work[lang]} text={copy.workP[lang]} />
           <Showcase items={featured} lang={lang} label={copy.caseStudy[lang]} />
 
           {rest.length > 0 && (
             <div className="more">
-              <div className="more-hd rv"><span className="label"><b>+{rest.length}</b> {copy.others[lang]}</span></div>
+              <div className="more-hd rv"><span className="label">{copy.others[lang]}</span></div>
               <div className="grid3">
                 {rest.map((p, i) => (
                   <NextLink key={p.slug} href={`/${lang}/proiecte/${p.slug}`} className="card tile rv" style={d((i % 3) * 0.06)}>
@@ -112,7 +109,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       {/* ===== §02 EXPERIENȚĂ ===== */}
       <section className="sec" id="experienta">
         <div className="wrap">
-          <SecHead n="02" title={copy.exp[lang]} text={copy.expP[lang]} />
+          <SecHead title={copy.exp[lang]} text={copy.expP[lang]} />
           <ol className="xp">
             {experience.map((e) => (
               <li className="xp-row rv" key={e.company}>
@@ -134,12 +131,12 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       {/* ===== §03 PREMII ===== */}
       <section className="sec" id="premii">
         <div className="wrap">
-          <SecHead n="03" title={copy.awards[lang]} />
+          <SecHead title={copy.awards[lang]} />
           <div className="aw-grid">
             {awards.map((a, i) => (
               <article key={a.title} className={`card aw rv${i === 0 ? " first" : ""}`} style={d(i * 0.06)}>
-                <span className="label">{i === 0 && <span className="led" />}{a.kicker[lang]}</span>
-                {i === 0 && <span className="rank">#01</span>}
+                {i !== 0 && <span className="label">{a.kicker[lang]}</span>}
+                {i === 0 && <span className="rank">{a.kicker[lang]}</span>}
                 <h3>{a.title}</h3>
                 <span className="org">{a.org[lang]}</span>
                 <p>{a.text[lang]}</p>
@@ -152,11 +149,11 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       {/* ===== §04 STACK ===== */}
       <section className="sec" id="stack">
         <div className="wrap">
-          <SecHead n="04" title={copy.stack[lang]} text={copy.stackP[lang]} />
+          <SecHead title={copy.stack[lang]} text={copy.stackP[lang]} />
           <div className="matrix">
             {skills.map((g) => (
               <div className="mx rv" key={g.group.ro}>
-                <h3>{g.group[lang]}<span>{String(g.items.length).padStart(2, "0")}</span></h3>
+                <h3>{g.group[lang]}</h3>
                 <p>{g.items.map((x, i) => <span key={x}>{i > 0 && <i>/</i>}{x}</span>)}</p>
                 <div className="hr" />
               </div>
@@ -168,7 +165,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       {/* ===== §05 CONTACT ===== */}
       <section className="sec" id="contact">
         <div className="wrap">
-          <SecHead n="05" title={copy.nav[4][1][lang]} />
+          <SecHead title={copy.nav[4][1][lang]} />
           <div className="contact">
             <div className="rv">
               <h2>{copy.contactT[lang]}<br /><span>{copy.contactT2[lang]}</span></h2>
