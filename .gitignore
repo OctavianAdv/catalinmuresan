@@ -7,3 +7,9 @@ next-env.d.ts
 .env*
 .DS_Store
 Thumbs.db
+
+# runtime
+uploads/
+deploy/
+.env.local
+.next-test/

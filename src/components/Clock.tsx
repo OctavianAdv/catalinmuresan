@@ -1,16 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { profile } from "@/data/site";
 
-export default function Clock() {
+export default function Clock({ tz }: { tz: string }) {
   const [t, setT] = useState("--:--");
   useEffect(() => {
-    const f = new Intl.DateTimeFormat("ro-RO", { hour: "2-digit", minute: "2-digit", timeZone: profile.timezone });
+    const f = new Intl.DateTimeFormat("ro-RO", { hour: "2-digit", minute: "2-digit", timeZone: tz });
     const tick = () => setT(f.format(new Date()));
     tick();
-    const id = setInterval(tick, 10000);
+    const id = setInterval(tick, 15000);
     return () => clearInterval(id);
-  }, []);
-  return <time suppressHydrationWarning>{t}</time>;
+  }, [tz]);
+  return <strong suppressHydrationWarning>{t}</strong>;
 }

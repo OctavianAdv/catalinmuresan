@@ -1,63 +1,63 @@
 # Mureșan Cătălin — CV & portofoliu
 
-Site personal construit cu **Next.js 16**, **React 19** și **TypeScript**. Se exportă static, deci merge pe orice hosting (HestiaCP, cPanel, Nginx, Apache) fără Node.js pe server și fără bază de date.
+Site personal bilingv (RO / EN) cu panou de administrare, construit cu **Next.js 16**, **React 19**, **TypeScript** și **MySQL**.
 
-## Comenzi
+- `/ro`, `/en` — site-ul public
+- `/ro/proiecte/<slug>` — studiile de caz
+- `/admin` — proiecte (RO/EN, imagini, ordine, publicat/recomandat) și mesajele din formularul de contact
 
-```bash
-npm install        # o singură dată
-npm run dev        # dezvoltare: http://localhost:3000
-npm run build      # generează site-ul final în folderul out/
-npm run deploy     # build + verificare: arată câte fișiere trebuie urcate
-npm start          # previzualizează local folderul out/
-```
-
-## Publicare pe server
-
-1. `npm run deploy`
-2. Urcă **tot conținutul** folderului `out/` în rădăcina domeniului (ex. `public_html/`).
-
-Pentru link-uri corecte în preview-urile de pe social media, construiește cu domeniul final:
+## Pornire locală
 
 ```bash
-SITE_URL=https://domeniul-tau.ro npm run build
+npm install
+cp .env.example .env        # completează DB_*, ADMIN_USER, AUTH_SECRET
+npm run hash-password -- "parola-ta-lunga"   # copiază rezultatul în .env
+npm run db:migrate          # creează tabelele și proiectele inițiale
+npm run dev                 # http://localhost:3000
 ```
 
-## Unde modific conținutul
+Fără MySQL configurat, site-ul afișează proiectele din `data/seed-projects.json`, iar adminul e doar în mod citire.
 
-Tot textul e în [`src/data/site.ts`](src/data/site.ts): profil, metrici, experiență, premii, competențe și proiecte.
+## Publicare
 
-**Proiect nou:** copiază un obiect din lista `projects`, schimbă `slug` (unic, fără spații) și textele. Capturile de ecran se pun în `public/projects/<folder>/`:
+```bash
+npm run deploy
+```
 
-| Fișier | Ce este |
+Comanda construiește folderul **`deploy/`**, cu tot ce trebuie pe server: aplicația Node.js, imaginile, schema MySQL și scripturile. Urcă folderul și urmează pașii din `deploy/DEPLOY.md`. Pe scurt: `.env`, apoi `npm run db:migrate`, apoi `npm start` (sau `app.js` ca fișier de pornire în panoul de hosting), plus un reverse proxy cu HTTPS.
+
+Cerințe pe server: Node.js 20.12+ și MySQL 5.7+ / 8 (sau MariaDB 10.4+).
+
+## Variabile `.env`
+
+| Variabilă | Rol |
 |---|---|
-| `desktop.jpg` | captura principală, 1440×900 |
-| `2.jpg`, `3.jpg` | secțiuni mai jos din pagină (galerie) |
-| `m.jpg` | captura de pe telefon, 390×844 |
+| `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME` | conexiunea MySQL |
+| `ADMIN_USER`, `ADMIN_PASSWORD_HASH` | contul de admin (hash bcrypt, din `npm run hash-password`) |
+| `AUTH_SECRET` | cheia sesiunilor, minim 32 de caractere |
+| `SITE_URL` | domeniul final, pentru link-urile de preview |
+| `UPLOAD_DIR` | unde se salvează imaginile încărcate din admin (implicit `./uploads`) |
+| `SMTP_*`, `CONTACT_TO` | opțional: email la fiecare mesaj nou |
 
-Apoi scrie numele folderului la `shots`. Fără `shots`, proiectul primește un vizual generat automat. Cu `featured: true`, proiectul apare ca studiu de caz mare pe prima pagină.
+## Unde se modifică conținutul
 
-## Paleta „Ember & Ion”
+- **Proiecte:** din `/admin`. Datele de pornire sunt în `data/seed-projects.json`.
+- **Texte fixe** (profil, experiență, premii, competențe, cifre): `src/lib/i18n.ts`.
+- **Stiluri:** `src/app/globals.css`. Accentul e `--accent: #ff7a1a`.
 
-Extrasă din culorile platformelor la care am lucrat:
+## Design
 
-| Culoare | Hex | Vine din |
-|---|---|---|
-| Ember | `#ff6a2b` | Octavian Tweaking, Bucharest Gaming Week, xSlayder |
-| Flare | `#ffb547` | xSlayder, Borisake |
-| Neon | `#ff4fd8` | TikMotionLab |
-| Ion | `#8b6cff` | TikMotionLab, Davidenko |
-| Signal | `#5eead4` | liniile teal din Octavian Tweaking, status |
-| Ink | `#0b0a10` | fundalurile închise comune tuturor |
-
-Gradientul semnătură trece de la cald (gaming, performanță) la rece (creatori, live), adică exact zonele în care lucrez.
+Sistemul „fișă tehnică”: fundal grafit, un singur accent portocaliu, fontul **Geist** pentru text și **Geist Mono** pentru etichete și cifre. Pagina folosește o grilă cu linii subțiri vizibile și secțiuni numerotate. Animațiile sunt discrete: titlul apare rând cu rând, liniile se desenează la scroll, cifrele numără, iar previzualizările trec una în alta.
 
 ## Structură
 
 ```
-src/app/                  pagini (acasă, /proiecte/[slug], 404)
-src/components/           header, efecte, liste, machete browser/telefon
-src/data/site.ts          tot conținutul
-public/projects/          capturile de ecran ale proiectelor
-scripts/pack.mjs          verificarea de după build
+src/app/(site)/[lang]/     site-ul public (acasă, proiecte, 404)
+src/app/(admin)/admin/     login, proiecte, mesaje
+src/app/media/             servește imaginile încărcate
+src/actions/               formular de contact + acțiunile din admin
+src/lib/                   MySQL, autentificare, upload, email, texte
+db/schema.sql              tabelele MySQL
+data/seed-projects.json    proiectele inițiale
+scripts/                   migrare, hash parolă, asamblare deploy/
 ```

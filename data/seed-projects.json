@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "octavian-tweaking",
+    "featured": true,
+    "period": "2019 — prezent",
+    "link_url": "https://octaviantweaking.com",
+    "repo_url": "",
+    "image_desktop": "/projects/octaviantweaking/desktop.jpg",
+    "image_mobile": "/projects/octaviantweaking/m.jpg",
+    "gallery": ["/projects/octaviantweaking/2.jpg", "/projects/octaviantweaking/3.jpg"],
+    "stack": ["Next.js", "React", "C# / .NET", "PowerShell", "Windows internals", "Linux"],
+    "title": { "ro": "Octavian Tweaking", "en": "Octavian Tweaking" },
+    "category": { "ro": "Produs propriu · Performanță Windows", "en": "Own product · Windows performance" },
+    "role": { "ro": "Founder & Software Engineer", "en": "Founder & Software Engineer" },
+    "summary": {
+      "ro": "Suită de optimizare Windows, BIOS și rețea pentru gameri, creatori și power users.",
+      "en": "Windows, BIOS and network optimisation suite for gamers, creators and power users."
+    },
+    "description": {
+      "ro": [
+        "Octavian Tweaking optimizează Windows, BIOS-ul și stiva de rețea cap-coadă, ca hardware-ul pe care îl ai deja să nu mai piardă cadre. Produsul are platforma Octavian Club, cu conturi, profile, documentație și feedback.",
+        "Utilitarul acoperă 7 subsisteme: procesor și scheduler, timere și întreruperi (MSI, interrupt affinity), grafică și frame pacing, memorie, rețea, input și serviciile sistemului.",
+        "Fiecare modificare e validată cu măsurători: frametimes cu PresentMon și CapFrameX, latență DPC/ISR cu LatencyMon și Windows Performance Analyzer. O singură schimbare o dată, fiecare reversibilă."
+      ],
+      "en": [
+        "Octavian Tweaking tunes Windows, the BIOS and the network stack end to end, so the hardware you already own stops leaving frames on the table. The product includes the Octavian Club platform with accounts, profiles, docs and feedback.",
+        "The utility covers 7 subsystems: CPU and scheduler, timers and interrupts (MSI, interrupt affinity), graphics and frame pacing, memory, network, input and system services.",
+        "Every change is validated with measurements: frametimes with PresentMon and CapFrameX, DPC/ISR latency with LatencyMon and Windows Performance Analyzer. One change at a time, each one reversible."
+      ]
+    },
+    "highlights": {
+      "ro": ["500+ PC-uri optimizate", "Rating 5.0 de la utilizatori", "7 subsisteme optimizate", "Activ din 2019"],
+      "en": ["500+ rigs tuned", "5.0 user rating", "7 subsystems tuned", "Active since 2019"]
+    }
+  },
+  {
+    "slug": "bucharest-gaming-week",
+    "featured": true,
+    "period": "2026 — prezent",
+    "link_url": "https://bucharestgamingweek.ro",
+    "repo_url": "",
+    "image_desktop": "/projects/bgw/desktop.jpg",
+    "image_mobile": "/projects/bgw/m.jpg",
+    "gallery": ["/projects/bgw/2.jpg", "/projects/bgw/3.jpg"],
+    "stack": ["Next.js 16", "React 19", "Tailwind 4", "MySQL 8", "Prisma 7", "GSAP", "three.js", "Tiptap"],
+    "title": { "ro": "Bucharest Gaming Week", "en": "Bucharest Gaming Week" },
+    "category": { "ro": "Platformă eveniment · CMS propriu", "en": "Event platform · Custom CMS" },
+    "role": { "ro": "Web Developer", "en": "Web Developer" },
+    "summary": {
+      "ro": "Site-ul oficial al celui mai mare eveniment de gaming din România, rescris de la zero.",
+      "en": "The official website of Romania's biggest gaming event, rebuilt from scratch."
+    },
+    "description": {
+      "ro": [
+        "Am înlocuit vechiul site WordPress cu o aplicație Next.js 16 complet custom, cu panou de administrare propriu. Site-ul public e bilingv (RO/EN), animat, mobile-first, cu un logo interactiv din particule WebGL, intro, tranziții între pagini și cursor custom.",
+        "Echipa festivalului construiește paginile dintr-un page builder vizual: 30 de blocuri, previzualizare live, ciorne, publicare și revizii. Din admin se editează conținutul, datele evenimentului, meniurile, tema, SEO, analytics și utilizatorii — fără cod.",
+        "Toate articolele, paginile și partenerii au fost importați automat din WordPress, iar imaginile au fost descărcate local și convertite în WebP."
+      ],
+      "en": [
+        "I replaced the old WordPress site with a fully custom Next.js 16 app and its own admin panel. The public site is bilingual (RO/EN), animated and mobile-first, with an interactive WebGL particle logo, intro, page transitions and a custom cursor.",
+        "The festival team builds pages in a visual page builder: 30 blocks, live preview, drafts, publishing and revisions. Content, event data, menus, theme, SEO, analytics and users are all edited from the admin — no code.",
+        "Every article, page and partner was imported automatically from WordPress, and all images were downloaded locally and converted to WebP."
+      ]
+    },
+    "highlights": {
+      "ro": ["Ediția a 10-a · 21–22 noiembrie 2026, Romexpo", "Page builder cu 30 de blocuri", "Bilingv RO / EN", "Migrare automată din WordPress"],
+      "en": ["10th edition · 21–22 November 2026, Romexpo", "Page builder with 30 blocks", "Bilingual RO / EN", "Automatic WordPress migration"]
+    }
+  },
+  {
+    "slug": "tikmotionlab",
+    "featured": true,
+    "period": "Nov 2026 — prezent",
+    "link_url": "https://tikmotionlab.com",
+    "repo_url": "",
+    "image_desktop": "/projects/tikmotionlab/desktop.jpg",
+    "image_mobile": "/projects/tikmotionlab/m.jpg",
+    "gallery": ["/projects/tikmotionlab/2.jpg", "/projects/tikmotionlab/3.jpg"],
+    "stack": ["Next.js", "TypeScript", "Animații", "E-commerce"],
+    "title": { "ro": "TikMotionLab", "en": "TikMotionLab" },
+    "category": { "ro": "Produs SaaS · Pre-lansare", "en": "SaaS product · Pre-launch" },
+    "role": { "ro": "Software Developer", "en": "Software Developer" },
+    "summary": {
+      "ro": "Animații și alerte premium pentru streamerii TikTok LIVE.",
+      "en": "Premium animations and alerts for TikTok LIVE streamers."
+    },
+    "description": {
+      "ro": [
+        "TikMotionLab oferă animații și alerte premium pentru TikTok LIVE: câte una pentru fiecare cadou, pachete pentru battle-uri și animații personalizate cu numele streamerului.",
+        "Dezvolt platforma în faza de pre-lansare și lucrez la redesign-ul complet: experiența principală, magazinul, pagina de produs, coșul, checkout-ul, contul, comenzile Custom și programul LAB Points."
+      ],
+      "en": [
+        "TikMotionLab delivers premium animations and alerts for TikTok LIVE: one for every gift, battle packs and custom animations with the streamer's name.",
+        "I'm developing the platform in its pre-launch phase and working on the complete redesign: the main experience, shop, product page, cart, checkout, account, Custom orders and the LAB Points programme."
+      ]
+    },
+    "highlights": {
+      "ro": ["Alerte pentru fiecare cadou TikTok", "Pachete pentru battle-uri", "Redesign complet în lucru"],
+      "en": ["An alert for every TikTok gift", "Battle packs", "Full redesign in progress"]
+    }
+  },
+  {
+    "slug": "orar-uab",
+    "featured": false,
+    "period": "2026",
+    "link_url": "",
+    "repo_url": "",
+    "image_desktop": "",
+    "image_mobile": "",
+    "gallery": [],
+    "stack": ["Next.js 16", "React 19", "TypeScript", "Tailwind 4", "MySQL", "JWT", "Docker"],
+    "title": { "ro": "Orar UAB", "en": "UAB Timetable" },
+    "category": { "ro": "Platformă universitară", "en": "University platform" },
+    "role": { "ro": "Full-stack Developer", "en": "Full-stack Developer" },
+    "summary": {
+      "ro": "Sistemul de orar al Universității „1 Decembrie 1918” din Alba Iulia, rescris din PHP în Next.js.",
+      "en": "The timetable system of “1 Decembrie 1918” University of Alba Iulia, rewritten from PHP to Next.js."
+    },
+    "description": {
+      "ro": [
+        "Am rescris aplicația de orar a universității din PHP în Next.js 16. Lucrează direct pe baza de date MySQL existentă, deci a înlocuit aplicația veche fără migrarea datelor.",
+        "Studenții își văd orarul grupei, îl salvează, îl exportă în calendar și îl tipăresc. Cadrele didactice își gestionează orarul: ore, săli, suprapuneri, ore cuplate, săptămâni pare/impare. Administratorii gestionează utilizatori, facultăți, specializări, discipline, săli, permisiuni și calendarul academic.",
+        "Interogări parametrizate, sesiuni JWT în cookie httpOnly, parole bcrypt și documentație de deploy pentru Linux, Docker și Windows Server."
+      ],
+      "en": [
+        "I rewrote the university's timetable app from PHP to Next.js 16. It runs directly on the existing MySQL database, so it replaced the old app without any data migration.",
+        "Students see their group's timetable, save it, export it to their calendar and print it. Teaching staff manage their own schedule: classes, rooms, overlaps, coupled classes, odd/even weeks. Admins manage users, faculties, programmes, courses, rooms, permissions and the academic calendar.",
+        "Parameterised queries, JWT sessions in httpOnly cookies, bcrypt passwords and deployment docs for Linux, Docker and Windows Server."
+      ]
+    },
+    "highlights": {
+      "ro": ["Înlocuiește aplicația PHP fără migrare de date", "Roluri: studenți, profesori, administratori", "Export iCalendar"],
+      "en": ["Replaces the PHP app with no data migration", "Roles: students, staff, admins", "iCalendar export"]
+    }
+  },
+  {
+    "slug": "neko-marketing",
+    "featured": false,
+    "period": "2026",
+    "link_url": "",
+    "repo_url": "",
+    "image_desktop": "",
+    "image_mobile": "",
+    "gallery": [],
+    "stack": ["Next.js 16", "Strapi 5", "MySQL 8", "TypeScript"],
+    "title": { "ro": "NEKO Marketing", "en": "NEKO Marketing" },
+    "category": { "ro": "Site de agenție + CMS", "en": "Agency website + CMS" },
+    "role": { "ro": "Full-stack Developer", "en": "Full-stack Developer" },
+    "summary": {
+      "ro": "Site și CMS pentru NEKO Marketing Agency: fiecare pagină se construiește din 21 de tipuri de secțiuni.",
+      "en": "Website and CMS for NEKO Marketing Agency: every page is built from 21 section types."
+    },
+    "description": {
+      "ro": [
+        "Site-ul agenției NEKO Marketing are două părți: un front-end Next.js 16 și un CMS Strapi 5 pe MySQL 8, unde agenția editează tot fără cod.",
+        "Agenția gestionează servicii, studii de caz, profile de creatori cu media kit, echipă, testimoniale video, cereri de ofertă cu status și chiar tema site-ului: culori, fonturi, colțuri, animații și efecte.",
+        "La fiecare salvare în CMS, site-ul se revalidează în câteva secunde. Totul rulează ca o singură aplicație Node.js, cu site-ul la / și adminul la /crm."
+      ],
+      "en": [
+        "The NEKO Marketing website has two parts: a Next.js 16 front-end and a Strapi 5 CMS on MySQL 8, where the agency edits everything without code.",
+        "The agency manages services, case studies, creator profiles with media kits, team, video testimonials, enquiries with lead status and even the site theme: colours, fonts, corners, animations and effects.",
+        "Every save in the CMS revalidates the site within seconds. Everything runs as a single Node.js app, with the site at / and the admin at /crm."
+      ]
+    },
+    "highlights": {
+      "ro": ["21 tipuri de secțiuni", "Tema editabilă din CMS", "CRM pentru cereri de ofertă"],
+      "en": ["21 section types", "Theme editable from the CMS", "CRM for enquiries"]
+    }
+  },
+  {
+    "slug": "helium-drm-fixer",
+    "featured": false,
+    "period": "Oct 2026",
+    "link_url": "",
+    "repo_url": "https://github.com/OctavianAdv/helium-drm-fixer",
+    "image_desktop": "",
+    "image_mobile": "",
+    "gallery": [],
+    "stack": ["TypeScript", "Bun", "PowerShell", "Bash", "GitHub Actions"],
+    "title": { "ro": "Helium DRM Fixer", "en": "Helium DRM Fixer" },
+    "category": { "ro": "Open-source · CLI + GUI", "en": "Open-source · CLI + GUI" },
+    "role": { "ro": "Autor", "en": "Author" },
+    "summary": {
+      "ro": "Activează Widevine DRM în browserul Helium dintr-o comandă sau un click.",
+      "en": "Enables Widevine DRM in the Helium browser with one command or one click."
+    },
+    "description": {
+      "ro": [
+        "Găsește sau descarcă Widevine, îl instalează, verifică rezultatul chiar în Helium și îl ține actualizat. Are interfață CLI și GUI, 8 limbi și rulează pe 3 sisteme de operare.",
+        "Pipeline complet în GitHub Actions: CI, teste end-to-end și release automat. E distribuit prin Scoop, iar pachetul a fost trimis în registrul Microsoft winget."
+      ],
+      "en": [
+        "It finds or downloads Widevine, installs it, verifies the result inside Helium and keeps it up to date. It has a CLI and a GUI, 8 languages and runs on 3 operating systems.",
+        "Full GitHub Actions pipeline: CI, end-to-end tests and automated releases. It ships through Scoop, and a package was submitted to the Microsoft winget registry."
+      ]
+    },
+    "highlights": {
+      "ro": ["8 versiuni lansate", "227 de descărcări", "8 limbi · 3 sisteme de operare"],
+      "en": ["8 releases", "227 downloads", "8 languages · 3 operating systems"]
+    }
+  },
+  {
+    "slug": "linux-aegis",
+    "featured": false,
+    "period": "2026",
+    "link_url": "",
+    "repo_url": "",
+    "image_desktop": "",
+    "image_mobile": "",
+    "gallery": [],
+    "stack": ["Python", "Linux", "Phi-2", "CLI"],
+    "title": { "ro": "Linux Aegis", "en": "Linux Aegis" },
+    "category": { "ro": "Tool DevOps · AI", "en": "DevOps tool · AI" },
+    "role": { "ro": "Autor", "en": "Author" },
+    "summary": {
+      "ro": "„Doctor AI” pentru servere Linux: diagnostichează, repară și optimizează VPS-uri și servere dedicate.",
+      "en": "An “AI doctor” for Linux servers: diagnoses, fixes and tunes VPS and dedicated machines."
+    },
+    "description": {
+      "ro": [
+        "Linux Aegis scanează sănătatea sistemului (memorie, CPU, disc, procese), rețeaua (conectivitate, DNS, porturi, interfețe) și performanța (load, I/O, context switches) și detectează problemele specifice fiecărei distribuții.",
+        "Analiza poate folosi un model AI local (Microsoft Phi-2), deci funcționează și offline. Siguranța e pe primul loc: dry-run implicit, execuție izolată, snapshot-uri ale configurațiilor și rollback automat."
+      ],
+      "en": [
+        "Linux Aegis scans system health (memory, CPU, disk, processes), the network (connectivity, DNS, ports, interfaces) and performance (load, I/O, context switches), and detects distro-specific problems.",
+        "Analysis can use a local AI model (Microsoft Phi-2), so it also works offline. Safety comes first: dry-run by default, sandboxed execution, configuration snapshots and automatic rollback."
+      ]
+    },
+    "highlights": {
+      "ro": ["Model AI local, offline", "Dry-run + rollback automat", "Tuning memorie, CPU, I/O, TCP"],
+      "en": ["Local, offline AI model", "Dry-run + automatic rollback", "Memory, CPU, I/O, TCP tuning"]
+    }
+  },
+  {
+    "slug": "m1lator",
+    "featured": false,
+    "period": "Oct 2026",
+    "link_url": "",
+    "repo_url": "https://github.com/OctavianAdv/m1lator",
+    "image_desktop": "",
+    "image_mobile": "",
+    "gallery": [],
+    "stack": ["C#", "PowerShell", "HTML / CSS", "JavaScript"],
+    "title": { "ro": "m1lator", "en": "m1lator" },
+    "category": { "ro": "Open-source · Mod BlueStacks", "en": "Open-source · BlueStacks mod" },
+    "role": { "ro": "Autor", "en": "Author" },
+    "summary": {
+      "ro": "Mod pentru BlueStacks 4: temă glass, până la 1000 FPS, fără telemetrie și reclame.",
+      "en": "BlueStacks 4 mod: glass theme, up to 1000 FPS, no telemetry and no ads."
+    },
+    "description": {
+      "ro": [
+        "Temă nouă cu efect de sticlă și 6 variante de culoare, până la 1000 FPS, latență mai mică, fără telemetrie și fără reclame.",
+        "Instalare cu backup automat, auto-update din GitHub și un tool de diagnoză care detectează problemele de performanță."
+      ],
+      "en": [
+        "A new glass theme with 6 colour variants, up to 1000 FPS, lower latency, no telemetry and no ads.",
+        "Installer with automatic backup, auto-update from GitHub and a diagnostic tool that detects performance problems."
+      ]
+    },
+    "highlights": {
+      "ro": ["Până la 1000 FPS", "6 teme de culoare", "Auto-update din GitHub"],
+      "en": ["Up to 1000 FPS", "6 colour themes", "Auto-update from GitHub"]
+    }
+  },
+  {
+    "slug": "xslayder",
+    "featured": true,
+    "period": "2026",
+    "link_url": "https://xslayder.pro",
+    "repo_url": "",
+    "image_desktop": "/projects/xslayder/desktop.jpg",
+    "image_mobile": "/projects/xslayder/m.jpg",
+    "gallery": ["/projects/xslayder/2.jpg", "/projects/xslayder/3.jpg"],
+    "stack": ["Next.js", "React"],
+    "title": { "ro": "xSlayder", "en": "xSlayder" },
+    "category": { "ro": "Site creator de conținut", "en": "Content creator website" },
+    "role": { "ro": "Web Developer", "en": "Web Developer" },
+    "summary": {
+      "ro": "Site-ul oficial al lui xSlayder: 1,5M abonați YouTube, 499K pe TikTok.",
+      "en": "xSlayder's official website: 1.5M YouTube subscribers, 499K on TikTok."
+    },
+    "description": {
+      "ro": ["Pagina oficială a creatorului xSlayder, cu toate canalele (TikTok, Instagram și trei canale YouTube), codul de parteneriat și cardurile partenerilor."],
+      "en": ["The official page of creator xSlayder, with every channel (TikTok, Instagram and three YouTube channels), the partner code and partner cards."]
+    },
+    "highlights": {
+      "ro": ["1,5M abonați YouTube", "499K urmăritori TikTok"],
+      "en": ["1.5M YouTube subscribers", "499K TikTok followers"]
+    }
+  },
+  {
+    "slug": "davidenko",
+    "featured": true,
+    "period": "2026",
+    "link_url": "https://davidenko.ro",
+    "repo_url": "",
+    "image_desktop": "/projects/davidenko/desktop.jpg",
+    "image_mobile": "/projects/davidenko/m.jpg",
+    "gallery": ["/projects/davidenko/2.jpg", "/projects/davidenko/3.jpg"],
+    "stack": ["Next.js", "React"],
+    "title": { "ro": "Davidenko", "en": "Davidenko" },
+    "category": { "ro": "Site creator de conținut", "en": "Content creator website" },
+    "role": { "ro": "Web Developer", "en": "Web Developer" },
+    "summary": {
+      "ro": "Site-ul streamerului Davidenko: 270K+ urmăritori și 7M+ like-uri pe TikTok.",
+      "en": "Streamer Davidenko's website: 270K+ followers and 7M+ likes on TikTok."
+    },
+    "description": {
+      "ro": ["Pagina oficială a streamerului Davidenko, cu link-urile spre YouTube, Kick, TikTok, Instagram și Discord, codul de parteneriat și cardurile partenerilor."],
+      "en": ["Streamer Davidenko's official page, with links to YouTube, Kick, TikTok, Instagram and Discord, the partner code and partner cards."]
+    },
+    "highlights": {
+      "ro": ["270K+ urmăritori TikTok", "7M+ like-uri"],
+      "en": ["270K+ TikTok followers", "7M+ likes"]
+    }
+  },
+  {
+    "slug": "borisake",
+    "featured": true,
+    "period": "2026",
+    "link_url": "https://borisake.ro",
+    "repo_url": "",
+    "image_desktop": "/projects/borisake/desktop.jpg",
+    "image_mobile": "/projects/borisake/m.jpg",
+    "gallery": ["/projects/borisake/2.jpg", "/projects/borisake/3.jpg"],
+    "stack": ["Next.js", "React"],
+    "title": { "ro": "Borisake", "en": "Borisake" },
+    "category": { "ro": "Site creator de conținut", "en": "Content creator website" },
+    "role": { "ro": "Web Developer", "en": "Web Developer" },
+    "summary": {
+      "ro": "Site-ul lui Borisake — de la arhiva ATARI la producție live pentru ESL și Esports World Cup.",
+      "en": "Borisake's website — from the ATARI archive to live production for ESL and the Esports World Cup."
+    },
+    "description": {
+      "ro": ["Pagina oficială a lui Borisake, variety streamer live pe Twitch, Kick, YouTube și TikTok: program de stream, contact pentru colaborări, Discord și parteneri."],
+      "en": ["Borisake's official page — a variety streamer live on Twitch, Kick, YouTube and TikTok: stream schedule, business contact, Discord and partners."]
+    },
+    "highlights": {
+      "ro": ["Live de luni până vineri", "Twitch · Kick · YouTube · TikTok"],
+      "en": ["Live Monday to Friday", "Twitch · Kick · YouTube · TikTok"]
+    }
+  }
+]

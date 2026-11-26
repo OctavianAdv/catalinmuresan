@@ -1,62 +1,43 @@
 "use client";
 
-import Link from "next/link";
-import { useEffect, useState } from "react";
+import NextLink from "next/link";
 import { usePathname } from "next/navigation";
-import { profile } from "@/data/site";
-import Clock from "./Clock";
+import { useEffect, useState } from "react";
+import { copy, profile, type Lang } from "@/lib/i18n";
+import { Arrow } from "./icons";
 
-const LINKS = [
-  ["lucrari", "Lucrări"],
-  ["experienta", "Experiență"],
-  ["premii", "Premii"],
-  ["stack", "Stack"],
-  ["contact", "Contact"],
-] as const;
-
-export default function Header() {
-  const path = usePathname();
-  const home = path === "/";
+export default function Header({ lang }: { lang: Lang }) {
+  const path = usePathname() || `/${lang}`;
   const [on, setOn] = useState(false);
-  const [act, setAct] = useState("");
+  const swap = (l: Lang) => path.replace(/^\/(ro|en)(?=\/|$)/, `/${l}`);
+  const home = `/${lang}`;
 
   useEffect(() => {
-    const onScroll = () => setOn(scrollY > 20);
-    onScroll();
-    addEventListener("scroll", onScroll, { passive: true });
-    return () => removeEventListener("scroll", onScroll);
+    const f = () => setOn(scrollY > 20);
+    f();
+    addEventListener("scroll", f, { passive: true });
+    return () => removeEventListener("scroll", f);
   }, []);
-
-  useEffect(() => {
-    if (!home) return setAct("");
-    const io = new IntersectionObserver(
-      (es) => es.forEach((e) => e.isIntersecting && setAct(e.target.id)),
-      { rootMargin: "-45% 0px -50% 0px" }
-    );
-    LINKS.forEach(([id]) => { const el = document.getElementById(id); if (el) io.observe(el); });
-    const top = document.getElementById("top");
-    const ioTop = new IntersectionObserver(([e]) => e.isIntersecting && setAct(""), { threshold: 0.35 });
-    if (top) ioTop.observe(top);
-    return () => { io.disconnect(); ioTop.disconnect(); };
-  }, [home]);
 
   return (
     <header className={`hdr${on ? " on" : ""}`}>
       <div className="wrap hdr-in">
-        <Link href="/" className="logo" aria-label="Acasă">
-          <span className="logo-mark">{profile.initials}</span>
-          <span>{profile.name}<small>software · devops · security</small></span>
-        </Link>
+        <NextLink href={home} className="brand" aria-label={profile.fullName}>
+          <span className="brand-av">{profile.photo ? <img src={profile.photo} alt="" /> : profile.initials}</span>
+          <span className="brand-nm"><span>{profile.name}</span><span>software · devops</span></span>
+        </NextLink>
         <nav className="nav" aria-label="Secțiuni">
-          {LINKS.map(([id, label], i) => (
-            <Link key={id} href={`/#${id}`} className={act === id ? "act" : ""}>
-              <span>0{i + 1}</span>{label}
-            </Link>
+          {copy.nav.map(([id, label], i) => (
+            <NextLink key={id} href={`${home}#${id}`}><i>0{i + 1}</i>{label[lang]}</NextLink>
           ))}
         </nav>
-        <div className="hdr-cta">
-          <span className="hdr-clock"><i className="pulse" />{profile.location} · <Clock /></span>
-          <a className="btn btn-hot btn-sm" href={`mailto:${profile.email}`}>Hai să vorbim</a>
+        <div className="hdr-r">
+          <div className="lang" role="group" aria-label="Limba / Language">
+            {(["ro", "en"] as const).map((l) => (
+              <NextLink key={l} href={swap(l)} hrefLang={l} className={l === lang ? "on" : ""}>{l.toUpperCase()}</NextLink>
+            ))}
+          </div>
+          <a className="btn btn-accent btn-sm" href={`${home}#contact`}>{copy.contactBtn[lang]} <Arrow s={14} /></a>
         </div>
       </div>
     </header>
