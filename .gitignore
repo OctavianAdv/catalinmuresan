@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+deploy.zip
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.DS_Store
+Thumbs.db
